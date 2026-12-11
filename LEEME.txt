@@ -1,0 +1,3 @@
+GORILLA PHONES - paquete para Netlify
+Archivos: index.html, netlify.toml, package.json, functions/products.mjs
+Variables en Netlify (Environment variables): ADMIN_USER y ADMIN_PASS (tu usuario y contrasena del panel).
